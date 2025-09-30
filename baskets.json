@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "title": "Whole Wheat Bread",
+        "price": 2.49
+    },
+    {
+        "id": 2,
+        "title": "Organic Eggs (12 pcs)",
+        "price": 3.99
+    },
+    {
+        "id": 3,
+        "title": "Fresh Bananas (1 kg)",
+        "price": 1.29
+    },
+    {
+        "id": 4,
+        "title": "Milk 2% (1 liter)",
+        "price": 1.09
+    },
+    {
+        "id": 5,
+        "title": "Cheddar Cheese (200g)",
+        "price": 2.79
+    },
+    {
+        "id": 6,
+        "title": "Chicken Breast (1 kg)",
+        "price": 5.49
+    },
+    {
+        "id": 7,
+        "title": "Brown Rice (1 kg)",
+        "price": 2.19
+    },
+    {
+        "id": 8,
+        "title": "Tomatoes (1 kg)",
+        "price": 1.99
+    },
+    {
+        "id": 9,
+        "title": "Greek Yogurt (500g)",
+        "price": 3.49
+    },
+    {
+        "id": 10,
+        "title": "Orange Juice (1 liter)",
+        "price": 2.89
+    }
+]
