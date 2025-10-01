@@ -33,7 +33,7 @@ class Prince(Human):
 
 
 
-cinderella1= Cinderella('Boba', 20, 10)
+cinderella1 = Cinderella('Boba', 20, 10)
 cinderella2 = Cinderella('Ola', 35, 5)
 cinderella3 = Cinderella('Bob', 22, 6)
 cinderella4 = Cinderella('Mika', 23, 5)
